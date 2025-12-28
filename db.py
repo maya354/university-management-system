@@ -1,9 +1,10 @@
-import psycopg
+import psycopg2
 
 def get_connection():
-    return psycopg.connect(
+    conn = psycopg2.connect(
         host="localhost",
-        dbname="university1",  
+        database="university",
         user="postgres",
-        password="postgres123"
+        password="db797f59cb0b5"
     )
+    return conn
